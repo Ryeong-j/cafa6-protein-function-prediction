@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="918" height="522" viewBox="0 0 918 522" font-family="Pretendard, &#x27;Apple SD Gothic Neo&#x27;, &#x27;Malgun Gothic&#x27;, &#x27;Noto Sans KR&#x27;, sans-serif">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#94A3B8"/></marker><marker id="arrA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563EB"/></marker><filter id="sh" x="-10%" y="-10%" width="120%" height="140%"><feDropShadow dx="0" dy="1" stdDeviation="1.2" flood-color="#0F172A" flood-opacity="0.07"/></filter></defs>
+<rect x="0.5" y="0.5" width="917" height="521" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="28" y="48" font-size="20" font-weight="700" fill="#0F172A">Azure ML 학습·실험 구조</text>
+<text x="28" y="72" font-size="13" fill="#64748B">로컬에서 Job을 제출하면 버전으로 묶인 코드·환경·데이터로 클러스터가 실행합니다 (발표 4–10쪽)</text>
+<rect x="28.0" y="90.0" width="268.0" height="217.0" rx="14" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="42.0" y="111.0" font-size="13" font-weight="700" fill="#334155">로컬 PC</text>
+<rect x="374.0" y="90.0" width="515.5" height="374.0" rx="14" fill="#FFF9EC" stroke="#F3DFAE"/>
+<text x="388.0" y="111.0" font-size="13" font-weight="700" fill="#7A5200">Azure Machine Learning</text>
+<rect x="28.0" y="325.0" width="268.0" height="139.0" rx="14" fill="#EFFAF9" stroke="#C6EAE6"/>
+<text x="42.0" y="346.0" font-size="13" font-weight="700" fill="#0F5E59">Azure Storage</text>
+<path d="M 280.0 174.5 L 390.0 174.5" fill="none" stroke="#94A3B8" stroke-width="1.6" marker-end="url(#arr)"/>
+<path d="M 584.0 174.5 L 662.0 174.5" fill="none" stroke="#94A3B8" stroke-width="1.6" marker-end="url(#arr)"/>
+<path d="M 584.0 261.0 L 614.0 261.0 Q 623.0 261.0 623.0 252.0 L 623.0 183.5 Q 623.0 174.5 632.0 174.5 L 662.0 174.5" fill="none" stroke="#94A3B8" stroke-width="1.6" marker-end="url(#arr)"/>
+<path d="M 584.0 409.5 L 614.0 409.5 Q 623.0 409.5 623.0 400.5 L 623.0 183.5 Q 623.0 174.5 632.0 174.5 L 662.0 174.5" fill="none" stroke="#94A3B8" stroke-width="1.6" marker-end="url(#arr)"/>
+<path d="M 767.8 213.0 L 767.8 231.0" fill="none" stroke="#2563EB" stroke-width="1.6" marker-end="url(#arrA)"/>
+<path d="M 162.0 291.0 L 162.0 379.5" fill="none" stroke="#94A3B8" stroke-width="1.6" marker-end="url(#arr)"/>
+<path d="M 280.0 409.5 L 390.0 409.5" fill="none" stroke="#94A3B8" stroke-width="1.6" marker-end="url(#arr)"/>
+<rect x="44.0" y="144.5" width="236.0" height="60.0" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.1" filter="url(#sh)"/>
+<text x="162.0" y="170.5" text-anchor="middle" font-size="14" font-weight="700" fill="#0F172A">Azure ML SDK</text>
+<text x="162.0" y="188.5" text-anchor="middle" font-size="12" fill="#64748B">Python 코드로 Job 제출</text>
+<rect x="44.0" y="231.0" width="236.0" height="60.0" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.1" filter="url(#sh)"/>
+<text x="162.0" y="257.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0F172A">Storage Explorer</text>
+<text x="162.0" y="275.0" text-anchor="middle" font-size="12" fill="#64748B">Blob 직접 업로드·확인</text>
+<rect x="390.0" y="144.5" width="194.0" height="60.0" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.1" filter="url(#sh)"/>
+<text x="487.0" y="170.5" text-anchor="middle" font-size="14" font-weight="700" fill="#0F172A">Job</text>
+<text x="487.0" y="188.5" text-anchor="middle" font-size="12" fill="#64748B">코드 스냅샷 자동 업로드</text>
+<rect x="390.0" y="231.0" width="194.0" height="60.0" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.1" filter="url(#sh)"/>
+<text x="487.0" y="257.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0F172A">Environment</text>
+<text x="487.0" y="275.0" text-anchor="middle" font-size="12" fill="#64748B">conda 환경을 버전으로 재사용</text>
+<rect x="390.0" y="371.0" width="194.0" height="77.0" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.1" filter="url(#sh)"/>
+<text x="487.0" y="397.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0F172A">Data Asset</text>
+<text x="487.0" y="415.0" text-anchor="middle" font-size="12" fill="#64748B">버전별 데이터 스냅샷</text>
+<text x="487.0" y="432.0" text-anchor="middle" font-size="12" fill="#64748B">읽기 전용 마운트</text>
+<rect x="662.0" y="136.0" width="211.5" height="77.0" rx="10" fill="#F5F9FF" stroke="#2563EB" stroke-width="1.8" filter="url(#sh)"/>
+<text x="767.8" y="162.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0F172A">Compute Cluster</text>
+<text x="767.8" y="180.0" text-anchor="middle" font-size="12" fill="#64748B">GPU A100 · T4, CPU</text>
+<text x="767.8" y="197.0" text-anchor="middle" font-size="12" fill="#64748B">최소 노드 0 · 유휴 2분 뒤 축소</text>
+<rect x="662.0" y="231.0" width="211.5" height="60.0" rx="10" fill="#F5F9FF" stroke="#2563EB" stroke-width="1.8" filter="url(#sh)"/>
+<text x="767.8" y="257.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0F172A">MLflow</text>
+<text x="767.8" y="275.0" text-anchor="middle" font-size="12" fill="#64748B">loss · lr · Weighted F-max 기록</text>
+<rect x="44.0" y="379.5" width="236.0" height="60.0" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.1" filter="url(#sh)"/>
+<text x="162.0" y="405.5" text-anchor="middle" font-size="14" font-weight="700" fill="#0F172A">Blob 컨테이너</text>
+<text x="162.0" y="423.5" text-anchor="middle" font-size="12" fill="#64748B">학습 데이터 · 제출 파일</text>
+<rect x="303.8" y="164.5" width="62.4" height="20" rx="10" fill="#FFFFFF" stroke="#E5E7EB"/><text x="335.0" y="178.5" text-anchor="middle" font-size="11.5" fill="#475569">Job Push</text>
+<rect x="28" y="475" width="22" height="14" rx="4" fill="#F5F9FF" stroke="#2563EB" stroke-width="1.6"/>
+<text x="58" y="486" font-size="12.0" fill="#64748B">담당 영역</text>
+</svg>

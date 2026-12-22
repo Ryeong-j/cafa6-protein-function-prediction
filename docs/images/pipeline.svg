@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1021" height="599" viewBox="0 0 1021 599" font-family="Pretendard, &#x27;Apple SD Gothic Neo&#x27;, &#x27;Malgun Gothic&#x27;, &#x27;Noto Sans KR&#x27;, sans-serif">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#94A3B8"/></marker><marker id="arrA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563EB"/></marker><filter id="sh" x="-10%" y="-10%" width="120%" height="140%"><feDropShadow dx="0" dy="1" stdDeviation="1.2" flood-color="#0F172A" flood-opacity="0.07"/></filter></defs>
+<rect x="0.5" y="0.5" width="1020" height="598" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+<text x="28" y="48" font-size="20" font-weight="700" fill="#0F172A">CAFA 6 팀 예측 파이프라인</text>
+<text x="28" y="72" font-size="13" fill="#64748B">네 갈래 근거로 GO 기능을 예측하고 하나의 확률로 결합합니다 (발표 18쪽)</text>
+<rect x="28.0" y="214.0" width="184.5" height="139.0" rx="14" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="42.0" y="235.0" font-size="13" font-weight="700" fill="#334155">입력</text>
+<rect x="270.5" y="90.0" width="467.3" height="451.0" rx="14" fill="#F2F7FE" stroke="#D3E3F8"/>
+<text x="284.5" y="111.0" font-size="13" font-weight="700" fill="#1E4E8C">예측 브랜치</text>
+<rect x="795.8" y="214.0" width="197.4" height="233.0" rx="14" fill="#F1FAF4" stroke="#CBEBD6"/>
+<text x="809.8" y="235.0" font-size="13" font-weight="700" fill="#17663A">결합</text>
+<path d="M 196.5 298.5 L 232.5 298.5 Q 241.5 298.5 241.5 289.5 L 241.5 175.0 Q 241.5 166.0 250.5 166.0 L 286.5 166.0" fill="none" stroke="#94A3B8" stroke-width="1.6" marker-end="url(#arr)"/>
+<path d="M 196.5 298.5 L 286.5 298.5" fill="none" stroke="#2563EB" stroke-width="1.6" marker-end="url(#arrA)"/>
+<path d="M 196.5 298.5 L 232.5 298.5 Q 241.5 298.5 241.5 307.5 L 241.5 392.0 Q 241.5 401.0 250.5 401.0 L 286.5 401.0" fill="none" stroke="#94A3B8" stroke-width="1.6" marker-end="url(#arr)"/>
+<path d="M 196.5 298.5 L 232.5 298.5 Q 241.5 298.5 241.5 307.5 L 241.5 486.0 Q 241.5 495.0 250.5 495.0 L 286.5 495.0" fill="none" stroke="#94A3B8" stroke-width="1.6" marker-end="url(#arr)"/>
+<path d="M 483.1 166.0 L 541.1 166.0" fill="none" stroke="#94A3B8" stroke-width="1.6" marker-end="url(#arr)"/>
+<path d="M 483.1 298.5 L 541.1 298.5" fill="none" stroke="#2563EB" stroke-width="1.6" marker-end="url(#arrA)"/>
+<path d="M 483.1 401.0 L 541.1 401.0" fill="none" stroke="#94A3B8" stroke-width="1.6" marker-end="url(#arr)"/>
+<path d="M 483.1 495.0 L 541.1 495.0" fill="none" stroke="#94A3B8" stroke-width="1.6" marker-end="url(#arr)"/>
+<path d="M 721.8 298.5 L 811.8 298.5" fill="none" stroke="#94A3B8" stroke-width="1.6" marker-end="url(#arr)"/>
+<path d="M 721.8 166.0 L 757.8 166.0 Q 766.8 166.0 766.8 175.0 L 766.8 289.5 Q 766.8 298.5 775.8 298.5 L 811.8 298.5" fill="none" stroke="#94A3B8" stroke-width="1.6" marker-end="url(#arr)"/>
+<path d="M 721.8 401.0 L 757.8 401.0 Q 766.8 401.0 766.8 392.0 L 766.8 307.5 Q 766.8 298.5 775.8 298.5 L 811.8 298.5" fill="none" stroke="#94A3B8" stroke-width="1.6" marker-end="url(#arr)"/>
+<path d="M 721.8 495.0 L 757.8 495.0 Q 766.8 495.0 766.8 486.0 L 766.8 307.5 Q 766.8 298.5 775.8 298.5 L 811.8 298.5" fill="none" stroke="#94A3B8" stroke-width="1.6" marker-end="url(#arr)"/>
+<path d="M 894.5 328.5 L 894.5 371.0" fill="none" stroke="#94A3B8" stroke-width="1.6" marker-end="url(#arr)"/>
+<rect x="44.0" y="260.0" width="152.5" height="77.0" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.1" filter="url(#sh)"/>
+<text x="120.2" y="286.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0F172A">받는 정보</text>
+<text x="120.2" y="304.0" text-anchor="middle" font-size="12" fill="#64748B">단백질 서열 (MKLL…)</text>
+<text x="120.2" y="321.0" text-anchor="middle" font-size="12" fill="#64748B">종 인덱스 (TaxID)</text>
+<rect x="286.5" y="136.0" width="196.6" height="60.0" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.1" filter="url(#sh)"/>
+<text x="384.8" y="162.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0F172A">Foldseek</text>
+<text x="384.8" y="180.0" text-anchor="middle" font-size="12" fill="#64748B">AlphaFold 3D 구조 검색</text>
+<rect x="286.5" y="268.5" width="196.6" height="60.0" rx="10" fill="#F5F9FF" stroke="#2563EB" stroke-width="1.8" filter="url(#sh)"/>
+<text x="384.8" y="294.5" text-anchor="middle" font-size="14" font-weight="700" fill="#0F172A">TA-ESM2</text>
+<text x="384.8" y="312.5" text-anchor="middle" font-size="12" fill="#64748B">서열 + 계통 Cross-Attention</text>
+<rect x="444.5" y="259.5" width="32.6" height="18" rx="9" fill="#DBEAFE"/><text x="460.8" y="272.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1D4ED8">담당</text>
+<rect x="286.5" y="371.0" width="196.6" height="60.0" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.1" filter="url(#sh)"/>
+<text x="384.8" y="397.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0F172A">InterPro</text>
+<text x="384.8" y="415.0" text-anchor="middle" font-size="12" fill="#64748B">도메인 DB 교차 검증</text>
+<rect x="286.5" y="465.0" width="196.6" height="60.0" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.1" filter="url(#sh)"/>
+<text x="384.8" y="491.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0F172A">DIAMOND + LMDB</text>
+<text x="384.8" y="509.0" text-anchor="middle" font-size="12" fill="#64748B">서열 정렬 → GO 조회</text>
+<rect x="541.1" y="136.0" width="180.7" height="60.0" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.1" filter="url(#sh)"/>
+<text x="631.5" y="162.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0F172A">구조 유사 단백질의 GO</text>
+<text x="631.5" y="180.0" text-anchor="middle" font-size="12" fill="#64748B">점수 0.99 이상만 반영</text>
+<rect x="541.1" y="268.5" width="180.7" height="60.0" rx="10" fill="#F5F9FF" stroke="#2563EB" stroke-width="1.8" filter="url(#sh)"/>
+<text x="631.5" y="294.5" text-anchor="middle" font-size="14" font-weight="700" fill="#0F172A">예측값</text>
+<text x="631.5" y="312.5" text-anchor="middle" font-size="12" fill="#64748B">GO 40,122개 확률</text>
+<rect x="541.1" y="371.0" width="180.7" height="60.0" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.1" filter="url(#sh)"/>
+<text x="631.5" y="397.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0F172A">보수적 예측값</text>
+<text x="631.5" y="415.0" text-anchor="middle" font-size="12" fill="#64748B">전체 반영</text>
+<rect x="541.1" y="465.0" width="180.7" height="60.0" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.1" filter="url(#sh)"/>
+<text x="631.5" y="491.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0F172A">신뢰 가능한 상동 결과</text>
+<text x="631.5" y="509.0" text-anchor="middle" font-size="12" fill="#64748B">전체 반영</text>
+<rect x="811.8" y="268.5" width="165.4" height="60.0" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.1" filter="url(#sh)"/>
+<text x="894.5" y="294.5" text-anchor="middle" font-size="14" font-weight="700" fill="#0F172A">최종 예측 확률</text>
+<text x="894.5" y="312.5" text-anchor="middle" font-size="12" fill="#64748B">고득점 패치 + 순위 평균</text>
+<rect x="811.8" y="371.0" width="165.4" height="60.0" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.1" filter="url(#sh)"/>
+<text x="894.5" y="397.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0F172A">Kaggle 제출</text>
+<text x="894.5" y="415.0" text-anchor="middle" font-size="12" fill="#64748B">은메달 · 92위 / 2,259팀</text>
+<rect x="28" y="552" width="22" height="14" rx="4" fill="#F5F9FF" stroke="#2563EB" stroke-width="1.6"/>
+<text x="58" y="563" font-size="12.0" fill="#64748B">담당 영역</text>
+</svg>
