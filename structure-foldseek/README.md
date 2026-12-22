@@ -4,19 +4,19 @@
 
 | 항목 | 내용 |
 |---|---|
-| 담당 | 이\*현 (3D 구조 데이터 분석·파이프라인 설계, 앙상블 전략 수립·구현) |
-| 원본 저장소 | [juhyun302/cafa6-protein-function](https://github.com/juhyun302/cafa6-protein-function)을 커밋 기록째 이 폴더로 가져왔습니다. |
-| 코드 시점 | 원작성자가 대회 뒤(2026-11) 당시 스크립트와 노트북을 패키지·CLI·테스트로 정리한 판입니다. 처리 방식은 당시 코드를 따릅니다. |
+| 담당 | 이\*현<br>3D 구조 데이터 분석·파이프라인 설계, 앙상블 전략 수립·구현 |
+| 원본 저장소 | [juhyun302/cafa6-protein-function](https://github.com/juhyun302/cafa6-protein-function)<br>커밋 기록째 이 폴더로 가져왔습니다. |
+| 코드 시점 | 원작성자가 대회 뒤(2026-11) 당시 스크립트와 노트북을<br>패키지·CLI·테스트로 정리한 판입니다. 처리 방식은 당시 코드를 따릅니다. |
 
 ## 처리 흐름
 
 | 단계 | 처리 | 코드 |
 |---|---|---|
-| 1. 구조 수집 | FASTA에서 UniProt ID를 뽑고 AlphaFold DB API로 mmCIF 구조를 내려받습니다. 받아 둔 파일은 다시 받지 않습니다. | `download.py` |
-| 2. 구조 검색 | Foldseek로 5,000개씩 나눠 검색하고(max-seqs 20), 결과를 7열 TSV로 합칩니다. | `search.py` |
-| 3. GO 전이 | 자기 자신 hit를 빼고 alntmscore를 가중치로 GO 점수를 더한 뒤, 단백질별 최댓값으로 나눕니다. | `structure.py` |
-| 4. 상향 전파 | 자식 GO 점수를 조상 GO에 max로 올리고, BP·MF·CC마다 단백질당 상위 500개를 남깁니다. | `structure.py` |
-| 5. 앙상블 | 점수 0.99 이상인 구조 예측으로 팀 예측을 덮어쓰거나 채운 뒤, 전체 행의 백분위 순위를 평균합니다. | `ensemble.py` |
+| 1. 구조 수집 | FASTA에서 UniProt ID를 뽑아 AlphaFold DB에서<br>mmCIF 구조를 받습니다. 받아 둔 파일은 건너뜁니다. | `download.py` |
+| 2. 구조 검색 | Foldseek로 5,000개씩 나눠 검색하고(max-seqs 20),<br>결과를 7열 TSV로 합칩니다. | `search.py` |
+| 3. GO 전이 | 자기 자신 hit를 빼고 alntmscore를 가중치로 GO 점수를 더한 뒤,<br>단백질별 최댓값으로 나눕니다. | `structure.py` |
+| 4. 상향 전파 | 자식 GO 점수를 조상 GO에 max로 올리고,<br>BP·MF·CC마다 단백질당 상위 500개를 남깁니다. | `structure.py` |
+| 5. 앙상블 | 점수 0.99 이상인 구조 예측으로 팀 예측을 덮어쓰거나 채운 뒤,<br>전체 행의 백분위 순위를 평균합니다. | `ensemble.py` |
 
 당시 검색은 Azure ML의 CPU 환경에서 배치로 실행했습니다. 저장된 노트북 출력에는 배치 파일 30개와 검색 hit 2,488,745행이 남아 있습니다([실험 기록](docs/experiments.md)).
 
