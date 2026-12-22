@@ -1,0 +1,12 @@
+# 비밀값과 로컬 설정
+.env
+config.json
+credentials*.json
+*.pem
+*.key
+
+# 파이썬·편집기 부산물
+__pycache__/
+*.py[cod]
+.vscode/
+.idea/
