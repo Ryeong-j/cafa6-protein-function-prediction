@@ -150,20 +150,6 @@ DIAMOND 데이터베이스의 헤더에 GO를 담으면 저장 길이 제한 때
 
 가중 정밀도는 pident 50에서 BP·CC가 가장 높아 이 기준을 썼습니다. MF는 다른 브랜치가 더 잘 맞혀, DIAMOND는 BP·CC 보완에 무게를 뒀습니다.
 
-### 3-5. 서열 기준 모델 실험
-
-계통 정보를 서열 모델에 넣는 방식은 여러 모델로 실험했습니다(발표 36–43쪽). TA-ESM2는 그중 계통을 별도 입력으로 두고 Cross-Attention으로 결합한 방식입니다. 팀장이 작성한 실험 코드는 [structure-foldseek/models/sequence_baselines/](structure-foldseek/models/sequence_baselines/)에 보존되어 있습니다.
-
-| 실험 | 내용 | 코드 |
-|---|---|:---:|
-| ESM2 임베딩 | 650M·3B 모델로 긴 서열을 청크 단위로 임베딩 | 포함 |
-| 1D CNN | 잔차 합성곱 블록을 쌓은 계층형 분류기 | 포함 |
-| Attention MIL | 청크 임베딩을 Gated Attention으로 모아 예측 | 포함 |
-| Gated Residual MLP | 상위 90개 종을 원핫으로 결합<br>학습 0.51이 Kaggle 제출에서 0.16으로 떨어져 과적합으로 판단 | 없음 |
-| FC-MIL | 계통을 문맥으로 쓰는 청크 MIL<br>검증 손실이 수렴하지 않음 | 제출 기록만 |
-
-Gated Residual MLP와 FC-MIL의 결과는 발표 41·43쪽 기준입니다.
-
 ---
 
 ## 4. 앙상블
@@ -260,7 +246,6 @@ cafa6-protein-function-prediction/
 └── structure-foldseek/             # Foldseek 구조 브랜치·앙상블 (원본: 이*현 저장소)
     ├── src/cafa_pipeline/          # 구조 수집·검색·GO 전이·전파·앙상블
     ├── azureml/                    # Azure ML 작업 제출
-    ├── models/sequence_baselines/  # 서열 기준 모델 실험 (홍*승 작성)
     └── tests/                      # 단위 테스트
 ```
 

@@ -30,12 +30,11 @@
 structure-foldseek/
 ├── src/cafa_pipeline/          # 구조 수집·검색·GO 전이·전파·앙상블과 CLI
 ├── scripts/cafa.py             # 설치 없이 CLI 실행
-├── azureml/                    # Azure ML 작업 제출(submit.py), FC-MIL 제출 기록
-├── models/sequence_baselines/  # 서열 기준 모델 실험(홍*승 작성): ESM2 임베딩, 1D CNN, Attention MIL
-├── notebooks/                  # 데이터 탐색, 서열 실험 분석
+├── azureml/                    # Azure ML 작업 제출(submit.py)
+├── notebooks/                  # 데이터 탐색
 ├── examples/                   # 합성 예제 입력
 ├── configs/                    # Azure 설정 템플릿(값은 비어 있음)
-├── environments/               # conda 환경(구조 처리, 서열 실험)
+├── environments/               # conda 환경(구조 처리)
 ├── docs/                       # 실행 순서·데이터 형식·방법·실험 기록
 └── tests/                      # 처리 로직 단위 테스트
 ```
@@ -61,6 +60,5 @@ python -m unittest discover -s tests                                   # 단위 
 | [docs/data-and-glossary.md](docs/data-and-glossary.md) | 파일 형식과 용어 |
 | [docs/experiments.md](docs/experiments.md) | 발표 수치와 공개 범위 |
 | [azureml/README.md](azureml/README.md) | Azure ML 작업 제출 |
-| [models/sequence_baselines/README.md](models/sequence_baselines/README.md) | 서열 기준 모델 실험 |
 
 당시 Azure 계정과 리소스는 대회 뒤 폐기되었습니다. Azure 제출 코드는 참고용으로 남겨 두었습니다.
