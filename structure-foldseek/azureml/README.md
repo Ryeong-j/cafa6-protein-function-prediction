@@ -32,3 +32,5 @@ python azureml/submit.py --stage propagate --data azureml:propagation-input:1 --
 | make-submission | pred_bp_propagated.tsv, pred_mf_propagated.tsv, pred_cc_propagated.tsv |
 
 mode=download로 데이터를 가져오고 결과는 명시적인 uri_folder 출력에 upload합니다. 원래 팀의 다른 학습 작업에서 사용한 ro_mount 전략과 구분됩니다. compute·environment·데이터 버전을 코드에 고정하지 않고 인자로 받습니다.
+
+experimental/submit-fc-mil.ipynb는 당시 제출 기록입니다. 필요한 학습 원본 파일이 현재 없으므로 바로 실행 가능한 학습 예제로 안내하지 않습니다.
